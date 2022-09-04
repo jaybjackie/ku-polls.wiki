@@ -53,6 +53,6 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 - Github as source code repository, issue tracking, and automatic testing.
 - Github Wiki for project documents.
 - Github Project for backlog, tasks, and work management.
-- Visual Studio Code IDE (Eclipse) for coding.
+- Visual Studio Code IDE for coding.
 - neovim text editor for coding.
 - to be added
