@@ -4,7 +4,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 | Iteration | Features                            | 
 |:---------:|:------------------------------------|
 |     1     | Display a list of poll questions    | 
-|*we are here | Participant can select a poll and submit vote for a choice.Their vote is added to the total.     | 
+|           | Participant can select a poll and submit vote for a choice.Their vote is added to the total.     | 
 |           | Participant can see total votes for each choice in a poll   |
 |           | A Poll has a start date & is visible only on and after this date   |
 |           | Administrator can add or modify poll questions and choices   |
