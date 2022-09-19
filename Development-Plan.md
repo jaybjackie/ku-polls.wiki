@@ -55,4 +55,4 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 - Github Project for backlog, tasks, and work management.
 - Visual Studio Code IDE for coding.
 - neovim text editor for coding.
-- to be added
+
