@@ -23,7 +23,9 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           | A user can change his previous vote while a poll is open.   |
 |           | Provide instructions for installing and running application. |
 |           | Provide sample data for polls, and instructions how to import it. |
-
+|4|Create data fixtures for the users and polls data, so an installer can recreate the database and your polls using any database|
+||Anyone can read the installation guide and install the app|
+||Anyone can using virtual env by following the instructions.
 ### Milestones
 
 | Iteration  | Milestone              |
@@ -35,6 +37,8 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |            | If a URL of unpublished poll is entered, user is redirected to polls list page. |
 |      3     | Users can login and logout. |
 |            | Logged-in users can vote, but allowed only 1 vote per poll.  User can change his/her vote on a poll. |
+|4| Anyone can install app by installation.|
+
 
 ## Software Process
 
